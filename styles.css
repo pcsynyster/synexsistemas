@@ -1,22 +1,25 @@
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "Space Grotesk"; src: url("fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
 @font-face { font-family: "Inter"; src: url("fonts/inter.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 
 :root {
-  --bg: #000000;
-  --bg-2: #0f0f10;
+  --bg: #0a0a0b;
+  --bg-2: #101012;
   --vidro: rgba(28, 28, 30, 0.72);
   --borda: rgba(255, 255, 255, 0.08);
-  --menta: #f5f5f7;
-  --menta-2: #d2d2d7;
-  --ciano: #86868b;
-  --texto: #f5f5f7;
-  --suave: #a1a1a6;
-  --mudo: #86868b;
-  --acento-rgb: 255, 255, 255;
-  --menta-texto: #1d1d1f;
+  --menta: #c6ff3d;
+  --menta-2: #a8e02a;
+  --ciano: #f4f4f1;
+  --texto: #f4f4f1;
+  --suave: #a8a8a3;
+  --mudo: #8a8a86;
+  --acento-rgb: 198, 255, 61;
+  --menta-texto: #0a0a0b;
   --alerta: #e5605c;
   --raio: 20px;
-  --fonte-titulo: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Helvetica Neue", Arial, sans-serif;
-  --fonte-corpo: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --fonte-titulo: "Space Grotesk", "Inter", "Helvetica Neue", Arial, sans-serif;
+  --fonte-corpo: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
 }
 
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
