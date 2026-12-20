@@ -1,12 +1,16 @@
 const WHATSAPP = "5584991421656";
 
 const MENSAGENS = {
-  oi: "Olá! Vim pelo site da Synex Sistemas e gostaria de conversar com um especialista sobre o meu negócio.",
-  diagnostico: "Olá! Vim pelo site da Synex Sistemas e gostaria de solicitar o diagnóstico gratuito da minha presença digital.",
-  contato: "Olá! Vim pelo site da Synex Sistemas e quero saber como ter um site ou sistema sob medida para o meu negócio.",
+  oi: "Olá! Vim pelo site da Synex Sistemas e gostaria de conversar com um especialista sobre um app de gestão para o meu negócio.",
+  diagnostico: "Olá! Vim pelo site da Synex Sistemas e gostaria de solicitar o diagnóstico gratuito do meu negócio.",
+  contato: "Olá! Vim pelo site da Synex Sistemas e quero saber como ter um app de gestão sob medida para o meu negócio.",
   duvida: "Olá! Vim pelo site da Synex Sistemas e tenho uma dúvida:",
   presencial: "Olá! Sou da região de Natal/Parnamirim e gostaria de agendar uma reunião presencial para conhecer as soluções da Synex para a minha empresa.",
   parcelar: "Olá! Vi no site da Synex Sistemas que dá para parcelar em até 12x e quero saber mais sobre o meu projeto.",
+  "app-oficina": "Olá! Vi o app para oficina no site da Synex Sistemas e quero um app assim no meu negócio.",
+  "app-loja": "Olá! Vi o app para loja e estoque no site da Synex Sistemas e quero um app assim no meu negócio.",
+  "app-lava": "Olá! Vi o app para lava-rápido e estética no site da Synex Sistemas e quero um app assim no meu negócio.",
+  "app-cobranca": "Olá! Vi o app de cobrança e financeiro no site da Synex Sistemas e quero um app assim no meu negócio.",
   vitrine: "Olá! Vi a demonstração de atendimento automático no site da Synex Sistemas e quero uma automação assim no meu negócio.",
 };
 
@@ -211,46 +215,44 @@ const obsTrilha = new IntersectionObserver(
 obsTrilha.observe(trilha);
 
 const ICONES = {
-  lampada: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
-  quadra: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14"/><circle cx="12" cy="12" r="3"/>',
-  camiseta: '<path d="M8 3 3 6l2 4 3-1v12h8V9l3 1 2-4-5-3a4 4 0 0 1-8 0z"/>',
+  chave: '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7V21h3.3l.9-.9V18h2.1l.9-.9V15h2.1l1.4-1.4a4 4 0 0 0 5.1-5.4l-2.6 2.6-2-2z"/>',
+  caixa: '<path d="M4 8l8-4 8 4v8l-8 4-8-4z"/><path d="M4 8l8 4 8-4M12 12v8"/>',
   agenda: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  moeda: '<circle cx="12" cy="12" r="9"/><path d="M14.5 9.5c-.4-1-1.400-1.500-2.500-1.500-1.400 0-2.500.8-2.500 2s1 1.700 2.500 2 2.500.8 2.500 2-1.100 2-2.500 2c-1.100 0-2.100-.5-2.500-1.500M12 6.500V8M12 16v1.500"/>',
 };
 const icone = (nome) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONES[nome]}</svg>`;
 
 const CENARIOS = [
   {
-    nicho: "Loja de Iluminação",
-    loja: "Lumen Iluminação LED",
-    icone: "lampada",
-    cliente:
-      "Olá! Gostaria de fechar o pedido do site:<br><b>2x</b> Refletor LED 100W (Branco Frio)<br><b>1x</b> Fita LED 5m<br><b>Total: R$ 389,70</b><br>Endereço: Capim Macio, Natal.",
-    resposta: "Pedido <b>#1042</b> confirmado! 💡 Separando no estoque. Segue a chave Pix com desconto:",
-    acao: "Copiar chave Pix",
+    nicho: "Oficina",
+    loja: "Oficina Mecânica",
+    icone: "chave",
+    cliente: "Oi! Minha moto já está pronta?",
+    resposta: "Olá! A ordem de serviço <b>#0421</b> foi concluída. Pode retirar hoje até as 18h. Segue o resumo:",
+    acao: "Ver ordem de serviço",
   },
   {
-    nicho: "Centro Esportivo",
-    loja: "Arena & Sport Club",
-    icone: "quadra",
-    cliente:
-      "Reserva solicitada pelo site:<br><b>Quadra de Beach Tennis</b><br>Quinta-feira às 19:00 (1h)<br>Aluguel de 2 raquetes<br><b>Total: R$ 90,00</b>",
-    resposta: "Horário reservado com sucesso! 🎾 Enviamos o comprovante para a portaria. Bom jogo!",
+    nicho: "Loja de Importados",
+    loja: "Loja de Importados",
+    icone: "caixa",
+    cliente: "Tem fone Bluetooth aí?",
+    resposta: "Temos <b>4 unidades</b> em estoque, a <b>R$ 89,90</b>. Já separei uma para você retirar na loja.",
+    acao: "Confirmar reserva",
   },
   {
-    nicho: "Moda & Varejo",
-    loja: "Use Urban Store",
-    icone: "camiseta",
-    cliente:
-      "Novo pedido via catálogo:<br><b>1x</b> Camiseta Oversized Preta (Tam G)<br><b>1x</b> Boné Strapback<br><b>Total: R$ 179,90</b><br>Retirada no balcão.",
-    resposta: "Pedido recebido! 📦 Já estamos separando seu pacote na loja. Te avisamos assim que estiver pronto para retirada!",
-  },
-  {
-    nicho: "Prestação de Serviços",
-    loja: "Clínica & Estética",
+    nicho: "Estética Automotiva",
+    loja: "Estética Automotiva",
     icone: "agenda",
-    cliente:
-      "Agendamento pelo portal:<br><b>Avaliação Inicial com Especialista</b><br>Sexta às 14:30<br>Paciente: Lucas Silva",
-    resposta: "Olá, Lucas! Consulta pré-agendada na agenda do doutor. 📅 Confirmamos sua presença por aqui 2h antes!",
+    cliente: "Quero lavar o carro na sexta à tarde.",
+    resposta: "Sexta às <b>15:00</b> está livre. Agendamento confirmado, e enviamos um lembrete 2h antes.",
+  },
+  {
+    nicho: "Cobrança",
+    loja: "Garagem Central",
+    icone: "moeda",
+    cliente: "Quanto eu devo este mês?",
+    resposta: "Você tem 1 cobrança de <b>R$ 780,00</b> com vencimento em 20/12. Chave Pix para pagar:",
+    acao: "Copiar chave Pix",
   },
 ];
 

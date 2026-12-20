@@ -1,20 +1,21 @@
 # Synex Sistemas
 
-> A Synex Sistemas é uma empresa de Natal (RN) que cria sites rápidos, landing pages, catálogos digitais com pedido direto no WhatsApp e sistemas web sob medida para empresas de qualquer segmento. Atende presencialmente Natal, Parnamirim e a região metropolitana, e online todo o Brasil.
+> A Synex Sistemas é uma empresa de Natal (RN) que cria apps de gestão sob medida para empresas de todo o Brasil: agenda, financeiro, estoque, cobranças e ordens de serviço no celular. Atendimento online para todo o Brasil e presencial em Natal, Parnamirim e região metropolitana.
 
 ## Serviços
 
-- Criação de sites e landing pages de alta performance: carregamento rápido, adaptados para celular e com contato direto pelo WhatsApp.
-- Catálogos digitais inteligentes: o cliente monta o pedido sozinho e envia a lista com itens, valores e endereço para o WhatsApp da loja.
-- Sistemas web e painéis administrativos sob medida: controle de pedidos, agendamentos e estoque.
-- Infraestrutura e suporte: publicação, domínio próprio, certificado SSL e manutenção depois da entrega.
+- Agenda e agendamentos: calendário mensal com clientes e horários.
+- Financeiro e cobranças: entradas, saídas, contas a pagar e a receber, cobrança pelo WhatsApp com mensagem pronta.
+- Estoque e ordens de serviço: controle de produtos e serviços, com PDF.
+- Suporte e evolução: publicação, segurança e ajustes depois da entrega.
+- Também faz sites, quando faz sentido para o negócio, mas o foco são os apps de gestão.
 
 ## Como funciona
 
 1. Diagnóstico gratuito do negócio.
-2. Desenvolvimento focado no celular, em velocidade e em conversão.
-3. Testes de velocidade e do pedido no WhatsApp antes de publicar.
-4. Lançamento com domínio próprio e acompanhamento.
+2. Desenvolvimento focado no celular, com a marca e a rotina do cliente.
+3. Testes do app com dados reais da rotina antes de publicar.
+4. Lançamento com a marca do cliente, ícone na tela do celular e acompanhamento.
 
 ## Diferenciais
 
@@ -22,7 +23,7 @@
 - Contato direto com o desenvolvedor responsável, sem intermediários.
 - Orçamento sob medida, com valor fechado antes de começar.
 
-## Projetos no ar
+## Projetos entregues
 
 - [MV LEDs](https://mvleds.com.br): catálogo digital de iluminação automotiva com pedido pelo WhatsApp (Parnamirim/RN).
 - [Marrada Sport Club](https://marradasportclub.com.br): site de complexo esportivo com reservas pelo WhatsApp (Parnamirim/RN).
