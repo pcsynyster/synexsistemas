@@ -620,6 +620,11 @@ a, button, .btn { touch-action: manipulation; -webkit-tap-highlight-color: trans
 .app__info h3 { font-size: 24px; margin-bottom: 8px; }
 .app__info p { color: var(--suave); }
 .app__link { display: inline-block; margin-top: 16px; color: var(--menta); font-weight: 500; }
+.apps__destaque { margin: 0 0 24px; border-radius: var(--raio); overflow: hidden; border: 1px solid var(--borda); background: #000; }
+.apps__destaque img { display: block; width: 100%; height: auto; }
+.app--largo { grid-column: 1 / -1; display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; }
+.app--largo .app__info { padding: 32px; }
+@media (max-width: 760px) { .app--largo { grid-template-columns: 1fr; } .app--largo .app__info { padding: 20px 22px 24px; } }
 .apps__nota { margin-top: 22px; font-size: 13px; color: var(--mudo); text-align: center; }
 @media (max-width: 760px) {
   .apps__grade { grid-template-columns: 1fr; }
